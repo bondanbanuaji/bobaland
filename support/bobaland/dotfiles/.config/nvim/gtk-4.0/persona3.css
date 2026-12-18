@@ -1,0 +1,120 @@
+/* 
+ * Persona 3 Reload Theme for Nautilus (GTK4)
+ * Author: Antigravity
+ * 
+ * Instructions:
+ * Import this file in your ~/.config/gtk-4.0/gtk.css using:
+ * @import "persona3.css";
+ * OR copy the contents into gtk.css (make sure to backup existing config).
+ */
+
+/* Define Persona 3 Palette */
+@define-color p3_bg_color rgba(20, 25, 40, 0.85);       /* Deep Navy Blue with Transparency */
+@define-color p3_sidebar_bg rgba(15, 20, 35, 0.90);     /* Darker Sidebar */
+@define-color p3_cyan #6FFFE9;                          /* Moonlight Cyan / Light Blue */
+@define-color p3_dark_accent #1B263B;                   /* UI Elements */
+@define-color p3_text #E0E6F0;                          /* White/Grey Text */
+@define-color p3_selected #00A896;                      /* Selection Teal */
+
+/* Main Window Transparency */
+window.background {
+    background-color: transparent;
+}
+
+/* General View Background */
+.view, .background, .nautilus-window {
+    background-color: @p3_bg_color;
+    color: @p3_text;
+}
+
+/* Navigation Sidebar */
+.navigation-sidebar {
+    background-color: @p3_sidebar_bg;
+    border-right: 1px solid alpha(@p3_cyan, 0.2);
+}
+
+.navigation-sidebar row:selected {
+    background-color: alpha(@p3_cyan, 0.2);
+    color: @p3_cyan;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.navigation-sidebar row:hover {
+    background-color: alpha(@p3_cyan, 0.05);
+}
+
+/* Headerbar / Top Bar */
+headerbar {
+    background-image: linear-gradient(90deg, #0f1423 0%, #1c2541 100%);
+    border-bottom: 2px solid @p3_cyan;
+    min-height: 46px;
+}
+
+headerbar label {
+    font-weight: 800;
+    color: @p3_cyan;
+    letter-spacing: 1px;
+}
+
+/* Buttons in Headerbar */
+headerbar button {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: @p3_cyan;
+    border: 1px solid alpha(@p3_cyan, 0.3);
+    border-radius: 4px; /* Angular look for P3 */
+    box-shadow: none;
+    margin: 2px;
+}
+
+headerbar button:hover {
+    background-color: alpha(@p3_cyan, 0.2);
+    border-color: @p3_cyan;
+}
+
+headerbar button:active {
+    background-color: @p3_cyan;
+    color: #000000;
+}
+
+/* Search Entry */
+headerbar entry {
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 1px solid @p3_cyan;
+    color: @p3_cyan;
+    border-radius: 0px; /* Sharp corners */
+}
+
+/* Main View Icons & Selection */
+.view.content-view {
+    padding: 10px;
+}
+
+/* Rubberband Selection (Drag select) */
+rubberband {
+    background-color: alpha(@p3_cyan, 0.1);
+    border: 1px solid @p3_cyan;
+}
+
+/* Selected Items */
+.view:selected, .view:selected:focus {
+    background-color: alpha(@p3_selected, 0.3);
+    border-radius: 4px;
+    color: white;
+}
+
+/* Scrollbars */
+scrollbar slider {
+    background-color: alpha(@p3_cyan, 0.3);
+    min-width: 8px;
+    border-radius: 4px;
+}
+
+scrollbar slider:hover {
+    background-color: @p3_cyan;
+}
+
+/* Remove rounded bottom corners for fuller integration */
+window {
+    border-radius: 0px; 
+}

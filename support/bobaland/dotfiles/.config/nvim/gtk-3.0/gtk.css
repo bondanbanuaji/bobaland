@@ -1,0 +1,281 @@
+/* ===============================
+ * Nautilus Colorful Rice Theme
+ * GTK 3.x – SAFE & STABLE
+ * Pastel Dark Palette
+ * =============================== */
+
+@import url("/home/boba/.config/colors/colors.css");
+
+/* ===============================
+ * GLOBAL
+ * =============================== */
+* {
+    outline-width: 0;
+    -gtk-outline-radius: 6px;
+    border-radius: 6px;
+    transition: all 150ms ease;
+}
+
+window {
+    background-color: @background;
+    color: @foreground;
+    font-family: "JetBrains Mono", "Fira Code", monospace;
+}
+
+/* ===============================
+ * NAUTILUS WINDOW
+ * =============================== */
+.nautilus-window {
+    background-image: linear-gradient(
+        to bottom right,
+        @background,
+        alpha(@purple, 0.06)
+    );
+}
+
+/* ===============================
+ * HEADERBAR
+ * =============================== */
+headerbar {
+    background-image: linear-gradient(
+        to right,
+        @surface-0,
+        @purple,
+        @blue,
+        @surface-0
+    );
+    border-bottom: 2px solid @purple;
+    box-shadow: 0 2px 10px alpha(@purple, 0.35);
+    padding: 6px;
+}
+
+headerbar button {
+    background-image: linear-gradient(to bottom, @purple, @blue);
+    border: 2px solid @lavender;
+    color: @background;
+    font-weight: bold;
+    padding: 6px 14px;
+    box-shadow: 0 2px 6px alpha(@purple, 0.3);
+}
+
+headerbar button:hover {
+    background-image: linear-gradient(to bottom, @pink, @purple, @lavender);
+    border-color: @glow;
+    box-shadow: 0 0 12px alpha(@pink, 0.5);
+}
+
+headerbar button:active {
+    background-image: linear-gradient(to bottom, @cyan, @teal);
+}
+
+headerbar entry {
+    background-color: @surface-0;
+    border: 2px solid @teal;
+    color: @foreground;
+    padding: 6px 10px;
+}
+
+headerbar entry:focus {
+    border-color: @purple;
+    box-shadow: 0 0 8px alpha(@purple, 0.4);
+}
+
+/* ===============================
+ * PATH BAR
+ * =============================== */
+.path-bar button {
+    background-image: linear-gradient(to right, @blue, @cyan);
+    border: 2px solid @sky;
+    color: @background;
+    padding: 4px 10px;
+}
+
+.path-bar button:hover {
+    background-image: linear-gradient(to right, @purple, @pink, @lavender);
+}
+
+.path-bar button:checked {
+    background-image: linear-gradient(to right, @cyan, @blue, @lavender);
+    font-weight: bold;
+}
+
+/* ===============================
+ * SIDEBAR
+ * =============================== */
+.sidebar {
+    background-image: linear-gradient(
+        to bottom,
+        @surface-0,
+        alpha(@purple, 0.06)
+    );
+    border-right: 2px solid @purple;
+}
+
+.sidebar row {
+    padding: 8px;
+    margin: 4px 0;
+}
+
+.sidebar row:hover {
+    background-image: linear-gradient(to right, @purple, @pink);
+    color: @background;
+}
+
+.sidebar row:selected {
+    background-image: linear-gradient(to right, @cyan, @blue, @lavender);
+    color: @background;
+    font-weight: bold;
+}
+
+/* ===============================
+ * LIST VIEW
+ * =============================== */
+.nautilus-list-view {
+    background-color: @bg-base;
+}
+
+.nautilus-list-view row:hover {
+    background-image: linear-gradient(to right, @cyan, @sky, @lavender);
+    color: @background;
+}
+
+.nautilus-list-view row:selected {
+    background-image: linear-gradient(to bottom, @purple, @pink, @lavender);
+    color: @background;
+    font-weight: bold;
+}
+
+/* ===============================
+ * ICON VIEW
+ * =============================== */
+.nautilus-canvas-item {
+    padding: 6px;
+}
+
+.nautilus-canvas-item:hover {
+    background-color: alpha(@purple, 0.25);
+    border: 2px solid @purple;
+}
+
+.nautilus-canvas-item:selected {
+    background-image: linear-gradient(135deg, @purple, @blue, @cyan);
+    border: 2px solid @glow;
+    box-shadow: 0 0 12px alpha(@purple, 0.45);
+}
+
+/* ===============================
+ * SCROLLBARS
+ * =============================== */
+scrollbar slider {
+    background-image: linear-gradient(to bottom, @purple, @pink, @lavender);
+    min-width: 12px;
+    min-height: 30px;
+}
+
+scrollbar slider:hover {
+    background-image: linear-gradient(to bottom, @cyan, @blue, @sky);
+}
+
+/* ===============================
+ * MENUS (GTK3 CORRECT)
+ * =============================== */
+menu {
+    background-color: @surface-0;
+    border: 2px solid @purple;
+    padding: 6px;
+    box-shadow: 0 4px 16px alpha(@purple, 0.4);
+}
+
+menu item {
+    padding: 6px 14px;
+    color: @foreground;
+}
+
+menu item:hover {
+    background-image: linear-gradient(to right, @cyan, @blue, @lavender);
+    color: @background;
+}
+
+menu separator {
+    background-color: alpha(@purple, 0.4);
+    min-height: 1px;
+}
+
+/* ===============================
+ * SEARCH BAR
+ * =============================== */
+searchbar {
+    background-color: @surface-0;
+    border-bottom: 2px solid @purple;
+}
+
+searchbar entry {
+    background-color: @bg-base;
+    border: 2px solid @cyan;
+}
+
+searchbar entry:focus {
+    border-color: @purple;
+    box-shadow: 0 0 10px alpha(@purple, 0.45);
+}
+
+/* ===============================
+ * BUTTONS (GLOBAL)
+ * =============================== */
+button {
+    background-image: linear-gradient(to bottom, @purple, @blue);
+    border: 2px solid @lavender;
+    color: @background;
+    font-weight: bold;
+}
+
+button:hover {
+    background-image: linear-gradient(to bottom, @pink, @purple);
+}
+
+button:active {
+    background-image: linear-gradient(to bottom, @cyan, @teal);
+}
+
+button:disabled {
+    background-color: @surface-1;
+    color: @border;
+}
+
+/* ===============================
+ * PROGRESS BAR
+ * =============================== */
+progressbar progress {
+    background-image: linear-gradient(
+        to right,
+        @green,
+        @cyan,
+        @blue,
+        @purple
+    );
+}
+
+/* ===============================
+ * TOOLTIP
+ * =============================== */
+tooltip {
+    background-color: @surface-1;
+    border: 2px solid @purple;
+    color: @foreground;
+}
+
+/* ===============================
+ * SELECTION
+ * =============================== */
+selection {
+    background-image: linear-gradient(to right, @purple, @pink);
+    color: @background;
+}
+
+/* ===============================
+ * RUBBERBAND
+ * =============================== */
+rubberband {
+    background-color: alpha(@purple, 0.25);
+    border: 2px solid @purple;
+}

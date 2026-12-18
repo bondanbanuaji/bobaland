@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Thunar Volume Manager
+Exec=thunar-volman
+OnlyShowIn=Hyprland;Wayland;
+X-GNOME-Autostart-enabled=true

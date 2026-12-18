@@ -1,0 +1,37 @@
+# runtime state — written by the shell, personal to each install
+bobalandbar/blur.json
+bobalandbar/clock_reminders.json
+bobalandbar/chrono.json
+bobalandbar/mpris_shazam.json
+bobalanddocks/pinned.json
+bobalanddocks/usage.json
+bobalanddocks/wallpaper.json
+bobalandmoji/config.json
+bobalandmoji/state.json
+bobalandkeys/state.json
+bobalandprefs/prefs.json
+bobalandwidgets/widgets.json
+bobalanddesktop/icons.json
+
+# editor / tooling
+.claude/
+*.qmlc
+*.jsc
+# a merge's leftovers
+*.orig
+*.rej
+
+# screenshot originals — the committed .webp versions are what the README uses
+assets/*.png
+
+# python bytecode from the emoji reader
+__pycache__/
+
+# generated on demand from each theme's own dark palette
+support/bobaland/themes/*/quickshell-light.json
+
+# the login screen's wallpaper, blurred from whatever the desktop is using
+support/sddm/bobaland/background.jpg
+
+# alarms set in Clock, personal like the rest
+bobalandbar/alarms.json

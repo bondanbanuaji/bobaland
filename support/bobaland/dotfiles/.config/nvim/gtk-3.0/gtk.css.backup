@@ -1,0 +1,75 @@
+/* Force solid background - disable transparency */
+* {
+    background-color: #000000;
+    color: #ffffff;
+    background-image: none;
+    opacity: 1.0;
+}
+
+/* Menus - force solid */
+menu,
+menubar,
+.menu,
+menu * {
+    background-color: #000000 !important;
+    background-image: none !important;
+    color: #ffffff !important;
+    opacity: 1.0 !important;
+}
+
+menuitem {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+}
+
+menuitem:hover {
+    background-color: #333333 !important;
+    background-image: none !important;
+}
+
+/* Popovers */
+popover,
+popover * {
+    background-color: #000000 !important;
+    background-image: none !important;
+    color: #ffffff !important;
+    opacity: 1.0 !important;
+}
+
+/* Windows */
+window,
+.background {
+    background-color: #000000 !important;
+    background-image: none !important;
+    opacity: 1.0 !important;
+}
+
+/* List items */
+row {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+}
+
+row:hover {
+    background-color: #333333 !important;
+}
+
+/* Entries/inputs */
+entry {
+    background-color: #1a1a1a !important;
+    color: #ffffff !important;
+    background-image: none !important;
+}
+
+/* Checkboxes and radios */
+check, radio {
+    background-color: #1a1a1a !important;
+    color: #ffffff !important;
+    background-image: none !important;
+}
+
+/* Disable all transparency effects */
+decoration {
+    background-color: #000000 !important;
+    background-image: none !important;
+}

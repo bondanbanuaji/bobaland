@@ -1,0 +1,84 @@
+{
+    "Created": "Boba",
+    "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+    "palette": {
+        "p3_blue": "#3a86ff",
+        "p3_cyan": "#ffffff",
+        "p3_deep": "#001a2c",
+        "p3_pink": "#f72585",
+        "p3_yellow": "#ffc54a",
+        "p3_white": "#d5e7f2",
+        "p3_black": "#1a1c23"
+    },
+    "blocks": [
+        {
+            "type": "prompt",
+            "alignment": "left",
+            "newline": true,
+            "segments": [
+                {
+                    "background": "p:p3_cyan",
+                    "foreground": "p:p3_deep",
+                    "leading_diamond": "\ue0b6",
+                    "style": "diamond",
+                    "template": "\uf2bd {{ .UserName }} ",
+                    "trailing_diamond": "\ue0b0",
+                    "type": "session"
+                },
+                {
+                    "background": "p:p3_blue",
+                    "foreground": "p:p3_white",
+                    "options": {
+                        "style": "full"
+                    },
+                    "style": "diamond",
+                    "template": " \uf07b {{ .Path }} ",
+                    "trailing_diamond": "\ue0b0",
+                    "type": "path"
+                },
+                {
+                    "background": "p:p3_pink",
+                    "foreground": "p:p3_white",
+                    "options": {
+                        "branch_icon": "\ue725 ",
+                        "fetch_status": true,
+                        "fetch_upstream_icon": true
+                    },
+                    "style": "diamond",
+                    "template": " {{ .HEAD }}{{ if gt .StashCount 0 }} \ueb4b {{ .StashCount }}{{ end }} ",
+                    "trailing_diamond": "\ue0b0",
+                    "type": "git"
+                },
+                {
+                    "background": "p:p3_yellow",
+                    "foreground": "p:p3_deep",
+                    "options": {
+                        "time_format": "15:04"
+                    },
+                    "style": "diamond",
+                    "template": " \udb82\udcd1 {{ .CurrentDate | date .Format }} ",
+                    "trailing_diamond": "\ue0b4",
+                    "type": "time"
+                }
+            ]
+        },
+        {
+            "type": "prompt",
+            "alignment": "left",
+            "newline": true,
+            "segments": [
+                {
+                    "foreground": "p:p3_cyan",
+                    "style": "plain",
+                    "template": "╰⚡ ",
+                    "type": "text"
+                }
+            ]
+        }
+    ],
+    "transient_prompt": {
+        "template": "<p:p3_cyan>\uf489 </><p:p3_blue>\uf0da</><p:p3_pink>\uf105</> "
+    },
+    "final_space": true,
+    "version": 2
+}

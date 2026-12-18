@@ -1,0 +1,228 @@
+/*
+ * ╔══════════════════════════════════════════════════════════════╗
+ * ║                     WAYBAR STYLESHEET                        ║
+ * ╚══════════════════════════════════════════════════════════════╝
+ */
+
+@import "../colors/colors.css";
+
+/* ===============================
+ * GLOBAL
+ * =============================== */
+
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 10px;
+    font-weight: bold;
+    background: transparent;
+    border: none;
+    min-height: 0;
+}
+
+#waybar {
+    background: transparent;
+    min-height: 24px;
+}
+
+/* ===============================
+ * LEFT MODULES
+ * =============================== */
+
+#custom-power {
+    background: alpha(@bg-base, 0.65);
+    color: @error;
+    border-radius: 10px;
+    padding: 0 10px;
+    margin: 0 4px;
+}
+
+#custom-power:hover {
+    background-color: #45475a;
+    color: @foreground;
+}
+
+#custom-activity {
+    background: alpha(@bg-base, 0.65);
+    color: @sand;
+    border-radius: 10px;
+    padding: 0 10px;
+    margin: 0 4px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+#custom-activity:hover {
+    background-color: #45475a;
+    color: @foreground;
+}
+
+/* ===============================
+ * CENTER – WORKSPACES
+ * =============================== */
+
+#workspaces {
+    background: alpha(@bg-base, 0.75);
+    border-radius: 10px;
+    padding: 0 4px;
+}
+
+#workspaces button {
+    color: @foreground;
+    padding: 0 7px;
+}
+
+#workspaces button.active {
+    color: @accent-primary;
+    background-color: alpha(@accent-primary, 0.35);
+    border: 1px solid @accent-primary;
+    margin: 0 3px;
+}
+
+#workspaces button.urgent {
+    color: @error;
+}
+
+#workspaces button:hover {
+    color: @accent-secondary;
+    background-color: alpha(@accent-secondary, 0.25);
+}
+
+/* ===============================
+ * RIGHT MODULES
+ * =============================== */
+
+#tray,
+#bluetooth,
+#custom-cava,
+#battery,
+#pulseaudio,
+#clock,
+#network {
+    background: alpha(@bg-base, 0.65);
+    border-radius: 10px;
+    padding: 0 10px;
+    margin: 0 3px;
+    color: @foreground;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+#tray:hover,
+#bluetooth:hover,
+#custom-cava:hover,
+#battery:hover,
+#pulseaudio:hover,
+#clock:hover,
+#network:hover {
+    background-color: #45475a;
+}
+
+/* ===============================
+ * MODULE COLORS (SEMANTIC)
+ * =============================== */
+
+#custom-cava {
+    animation: cava-color-cycle 80s linear infinite;
+}
+
+@keyframes cava-color-cycle {
+    0% {
+        color: @red;
+    }
+
+    12.5% {
+        color: @orange;
+    }
+
+    25% {
+        color: @yellow;
+    }
+
+    37.5% {
+        color: @green;
+    }
+
+    50% {
+        color: @teal;
+    }
+
+    62.5% {
+        color: @blue;
+    }
+
+    75% {
+        color: @purple;
+    }
+
+    87.5% {
+        color: @pink;
+    }
+
+    100% {
+        color: @red;
+    }
+}
+
+#bluetooth {
+    color: @info;
+}
+
+#battery {
+    color: @success;
+}
+
+#battery.warning {
+    color: @warning;
+}
+
+#battery.critical {
+    color: @error;
+}
+
+#pulseaudio {
+    color: @accent-tertiary;
+}
+
+#clock {
+    color: @accent-secondary;
+    margin-right: 6px;
+}
+
+/* ===============================
+ * NETWORK STATES
+ * =============================== */
+
+#network.wifi,
+#network.ethernet {
+    color: @success;
+}
+
+#network.disconnected,
+#network.disabled,
+#network.linked {
+    color: @error;
+}
+
+
+/* ===============================
+ * NOTIFICATION / CUSTOM ICON
+ * =============================== */
+
+#custom-miku {
+    background: alpha(@bg-base, 0.65);
+    background-image: url("assets/zero.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100%;
+    min-width: 16px;
+    min-height: 16px;
+    margin: 0 8px;
+    padding: 4px;
+    border-radius: 10px;
+    opacity: 0.85;
+    color: transparent;
+    transition: background-color 0.25s ease, opacity 0.2s ease;
+}
+
+#custom-miku:hover {
+    background-color: #45475a;
+    opacity: 1;
+}
