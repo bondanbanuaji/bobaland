@@ -29,7 +29,7 @@ The shell, its own apps, its own icons, pointer and login screen, all coloured b
   <a href="https://bondanbanuaji.github.io/bobaland/"><img alt="Website" src="https://img.shields.io/badge/WEBSITE-BONDANBANUAIJI.GITHUB.IO%2FBOBALAND-CBA6F7?style=for-the-badge&labelColor=1E1E2E"></a>
 </p>
 
-<img src="assets/hero.webp" alt="Bobaland 2.0 — Pastel Dark">
+<img src="assets/desktop.webp" alt="The Bobaland desktop: a clock, a calendar, the song playing and the weather on the left, battery, system and to-do widgets on the right, and the visualiser along the bottom">
 
 </div>
 
@@ -92,14 +92,34 @@ Google Sans Flex, built in
 
 ## A tour
 
-The bar runs along the top or the bottom as islands, notches or one full strip.
-The dock opens the launcher, the control centre lays its quick settings out on
-a grid you arrange, and desktop widgets and icons sit wherever you put them.
-Lumen handles files and every open/save dialog, Lens opens pictures and video,
-BobalandShot captures screenshots, text, colour and recordings, and Settings
-changes the whole desktop without a config file. Ten lock-screen styles and a
-matching login screen tie it together. Everything is themed from one palette,
-light or dark, and moves on springs.
+<table>
+<tr>
+<td width="50%"><img src="assets/apps.webp" alt="Settings, Lumen and Lens open together in a blue palette"><br><sub><b>Its own apps.</b> Settings, Lumen and Lens, all in the colours of the wallpaper.</sub></td>
+<td width="50%"><img src="assets/edit-mode.webp" alt="Edit mode with the widget panel open"><br><sub><b>Edit mode.</b> The widget panel beside the desktop it arranges.</sub></td>
+</tr>
+<tr>
+<td><img src="assets/control-centre-editor.webp" alt="The control centre's editor: blocks to add, the panel and layouts to start from"><br><sub><b>The control centre's editor.</b> Blocks to add, the panel itself, and layouts to start from.</sub></td>
+<td><img src="assets/lumen.webp" alt="Lumen in a green palette"><br><sub><b>Lumen.</b> Places, folders and a preview pane, in a green palette.</sub></td>
+</tr>
+<tr>
+<td><img src="assets/lyrics-widget.webp" alt="The Lyrics widget singing along word by word"><br><sub><b>Lyrics on the desktop.</b> The widget sings along, word by word.</sub></td>
+<td><img src="assets/lyrics-panel.webp" alt="The media panel's Lyrics page"><br><sub><b>Lyrics in the bar.</b> The media panel follows the song line by line.</sub></td>
+</tr>
+<tr>
+<td><img src="assets/bottom-bar.webp" alt="The bar as one strip along the bottom edge"><br><sub><b>The bottom edge.</b> One full bar, the dock's apps in the middle of it.</sub></td>
+<td><img src="assets/bobalandshot.webp" alt="BobalandShot over a frozen screen"><br><sub><b>BobalandShot.</b> Drag out a region or click a window on the frozen screen.</sub></td>
+</tr>
+<tr>
+<td><img src="assets/lock-screen.webp" alt="The lock screen with a big two-tone clock, the song playing and the weather"><br><sub><b>The lock screen.</b> Ten styles and widgets you place yourself; the login screen wears it too.</sub></td>
+<td><img src="assets/language.webp" alt="Settings in German, with the on-screen keyboard in the German layout"><br><sub><b>Your language.</b> Settings in German, and the on-screen keyboard in your layout.</sub></td>
+</tr>
+<tr>
+<td colspan="2"><img src="assets/workspaces-overview.webp" alt="The workspace overview pulled down from the top of the screen"><br><sub><b>The workspace overview.</b> Down from the top: every workspace with live pictures of its windows, and the scratchpads beneath.</sub></td>
+</tr>
+<tr>
+<td colspan="2"><img src="assets/desktop-icons.webp" alt="Desktop icons beside a shaped clock, the song playing, today's date and the day's progress"><br><sub><b>Desktop icons and widgets.</b> Your Desktop folder on the wallpaper, a shaped clock, what is playing, today and how much of the day has gone.</sub></td>
+</tr>
+</table>
 
 ## Install
 
@@ -279,6 +299,9 @@ it on the top or the bottom edge, and it slides over to the new one.
 <details>
 <summary><b>Quick settings on a grid you lay out yourself</b></summary>
 <br>
+
+<img src="assets/control-centre-editor.webp" alt="The control centre's editor">
+
 The System pill opens the control centre: brightness and volume with their
 devices behind them, Wi-Fi and Bluetooth with full panels, tiles, what is
 playing, and gauges for the CPU, memory, disk and battery. Untouched it is one
@@ -379,6 +402,9 @@ Widgets keep their space: icons step aside together and come back after.
 <details>
 <summary><b>Arrange the bar, the dock and the widgets where they stand</b></summary>
 <br>
+
+<img src="assets/edit-mode.webp" alt="Edit mode with the widget panel">
+
 Pick **Edit Desktop** from the desktop's right-click menu, or right-click any
 bar module, and the wallpaper shades over. Drag a bar module along the bar,
 into another group, or down off it; join neighbours into one island; drag the
@@ -394,6 +420,9 @@ toolbar opens the bar, dock, widgets and wallpaper; **Undo** (Ctrl+Z) and
 <details>
 <summary><b>A file manager of Bobaland's own, and every app's file dialog</b></summary>
 <br>
+
+<img src="assets/lumen.webp" alt="Lumen">
+
 `SUPER`+`E`, the dock or any folder opens it, and every app's *Open* and *Save*
 dialog is a Lumen window, with filters and an overwrite check. Tabs you can pin,
 colour and drag out into a window of their own; bookmarks with names and
@@ -427,6 +456,9 @@ Details, slideshow, full screen, and sending to your phone.
 <details>
 <summary><b>Screenshots, recordings, text and colours from one toolbar</b></summary>
 <br>
+
+<img src="assets/bobalandshot.webp" alt="BobalandShot">
+
 Print freezes the screen under a toolbar: **Screenshot**, **Record**, **Text** or
 **Colour**, of a region, a window or the whole screen. A magnifier, edges that
 snap to windows, Shift for a square, Space to move. The capture flies into a
@@ -443,6 +475,9 @@ microphone, with a countdown, a pill in the bar, and a GIF from the card.
 <details>
 <summary><b>Lyrics, covers, song identification and a visualiser</b></summary>
 <br>
+
+<img src="assets/lyrics-panel.webp" alt="The media panel's Lyrics page">
+
 The media panel's **Lyrics** page scrolls with the song: the line being sung
 springs up and fills with colour letter by letter, and a click on a line seeks
 there. The **Lyrics widget** sings along on the desktop word by word, as
